@@ -1,0 +1,40 @@
+
+
+SURFACE
+- sideBar
+-topBar
+-paneles grandes
+
+CARD
+-postCards
+-authorCards
+-summaryCards
+
+PRIMARY
+-buttons
+-active states
+-links
+-highlights
+-active tabs
+
+TEXT PRIMARY
+-titles
+-important content
+
+TEXT SECONDARY
+-descriptions
+-subtitles
+-labels
+-metadata
+
+BORDERS
+
+SUCCESS (green state)
+-posted
+-complete
+-success
+
+DANGER (red state)
+-delete
+-errors
+-warnings

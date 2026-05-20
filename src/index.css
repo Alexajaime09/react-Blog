@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Quicksand:wght@300..700&display=swap");
+
+@config "../tailwind.config.js";
+@import "tailwindcss";
+
+.heading-xl {
+  @apply text-[28px]
+    md:text-[32px]
+    font-light
+    leading-[110%]
+    text-primaryText
+    font-title;
+}
+
+.heading-lg {
+  @apply text-[20px]
+  md:text-[24px]
+  font-normal
+  leading-[110%]
+  text-primaryText
+  font-text;
+}
+/* 
+propiedad line-height TW=> leading = control the hight between lines of the text
+*/
+.body-md {
+  @apply text-[16px]
+  font-light
+  leading-[110%]
+  text-secondaryText
+  font-text;
+}
+
+.caption {
+  @apply text-[12px]
+  font-light
+  leading-[110%]
+  text-captionColor
+  font-text;
+}
