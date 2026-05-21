@@ -11,8 +11,9 @@ export default {
         secondaryColor: "#7c78b1",
         authorColor: "#c4c7c7",
         captionColor: "rgba(109, 111, 117, 1)",
-        redState: "rgba(6, 7, 8, 1)",
-        greenState: "rgba(97, 192, 45, 1)",
+        redState: "rgba(206, 91, 91, 1)",
+        greenState: "rgba(97, 192, 45, 0.37)",
+        greenStateText: "#94ff59",
         primaryText: "#fff",
         secondaryText: "rgba(183, 185, 185, 1)",
         colorBorder: "rgba(103, 103, 103, 1)",
@@ -22,6 +23,9 @@ export default {
       fontFamily: {
         text: ["Quicksand", "sans-serif"],
         title: ["Outfit", "sans-serif"],
+      },
+      fontSize: {
+        tiny: "11px",
       },
     },
   },

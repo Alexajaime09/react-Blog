@@ -13,18 +13,21 @@
 }
 
 .heading-lg {
-  @apply text-[20px]
+  @apply text-[16px]
+  line-clamp-1
   md:text-[24px]
   font-normal
   leading-[110%]
   text-primaryText
   font-text;
 }
+
 /* 
 propiedad line-height TW=> leading = control the hight between lines of the text
 */
 .body-md {
-  @apply text-[16px]
+  @apply text-[12px]
+  md:text-[16px]
   font-light
   leading-[110%]
   text-secondaryText
@@ -32,8 +35,9 @@ propiedad line-height TW=> leading = control the hight between lines of the text
 }
 
 .caption {
-  @apply text-[12px]
-  font-light
+  @apply text-[10px]
+  md:text-[12px]
+  font-bold
   leading-[110%]
   text-captionColor
   font-text;
